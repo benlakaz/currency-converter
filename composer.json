@@ -1,5 +1,5 @@
 {
-    "name": "currency-converter",
+    "name": "ben/currency-converter",
     "description": "PHP currency converter challenge",
     "type": "project",
     "require": {
