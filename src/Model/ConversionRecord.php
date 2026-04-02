@@ -2,6 +2,8 @@
 
 namespace App\Model;
 
+use App\Exception\CurrencyException;
+
 class ConversionRecord
 {
     private float $initialAmount;
@@ -15,6 +17,10 @@ class ConversionRecord
         float $convertedAmount,
         string $toCurrency
     ) {
+        if ($initialAmount <= 0) {
+            throw new CurrencyException('Amount must be greater than zero.');
+        }
+
         $this->initialAmount   = $initialAmount;
         $this->fromCurrency    = strtoupper($fromCurrency);
         $this->convertedAmount = $convertedAmount;
