@@ -1,0 +1,13 @@
+{
+    "name": "currency-converter",
+    "description": "PHP currency converter challenge",
+    "type": "project",
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
